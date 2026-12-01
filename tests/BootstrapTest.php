@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\Chain\Tests;
 
@@ -20,7 +22,7 @@ class BootstrapTest extends TestCase
     public function testInvalidChain(): void
     {
         $bootstrap = new Chain\Bootstrap([
-            'chain' => [new \stdClass,],
+            'chain' => [new \stdClass(),],
         ]);
 
         $this->expectException(base\InvalidConfigException::class);
@@ -42,7 +44,7 @@ class BootstrapTest extends TestCase
             'chain' => [
                 $element,
                 $element,
-            ]
+            ],
         ]);
 
         $bootstrap->bootstrap($this->app);
