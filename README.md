@@ -1,6 +1,9 @@
 # Yii2 Chaining Bootstrap
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-chain-bootstrap/version)](https://packagist.org/packages/horat1us/yii2-chain-bootstrap)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-chain-bootstrap/downloads)](https://packagist.org/packages/horat1us/yii2-chain-bootstrap)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-chain-bootstrap/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-chain-bootstrap/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-chain-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-chain-bootstrap)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-chain-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-chain-bootstrap)
+[![License](https://poser.pugx.org/horat1us/yii2-chain-bootstrap/license)](https://packagist.org/packages/horat1us/yii2-chain-bootstrap)
 
 This package provides yii2 bootstrap interface implementation that allows chaining few bootstraps
 into one. It may be useful when package includes few bootstraps.  
