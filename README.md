@@ -9,7 +9,7 @@ This package provides yii2 bootstrap interface implementation that allows chaini
 into one. It may be useful when package includes few bootstraps.  
 
 Previously it was included into horat1us/yii2-base package as 
-[BootstrapGroup](https://github.com/Horat1us/yii2-base/blob/1.16.0/src/BootstrapGroup.php).
+[BootstrapGroup](https://github.com/horat1us-oss/yii2-base/blob/1.16.0/src/BootstrapGroup.php).
 
 Compatibility: tested on PHP 8.4, PHP 8.5
 
